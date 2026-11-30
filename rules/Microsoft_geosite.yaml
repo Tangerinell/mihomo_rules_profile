@@ -1,4 +1,5 @@
 payload:
+    - aurora-customization-usw2.lithium.com
     - img-prod-cms-rt-microsoft-com.akamaized.net
     - img-s-msn-com.akamaized.net
     - mwf-service.akamaized.net
@@ -6,6 +7,9 @@ payload:
     - statics-marketingsites-eas-ms-com.akamaized.net
     - statics-marketingsites-eus-ms-com.akamaized.net
     - statics-marketingsites-wcus-ms-com.akamaized.net
+    - azure.microsoft.com
+    - azuremarketplace.microsoft.com
+    - location.microsoft.com
     - github-api.arkoselabs.com
     - github-cloud.s3.amazonaws.com
     - github-production-release-asset-2e65be.s3.amazonaws.com
@@ -61,21 +65,19 @@ payload:
     - oneocsp.microsoft.com
     - www.microsoft.com
     - prodforza.blob.core.windows.net
-    - azure.microsoft.com
-    - azuremarketplace.microsoft.com
-    - location.microsoft.com
     - +.microsoft
     - +.hotmail
     - +.office
     - +.skype
     - +.windows
-    - +.bing
     - +.azure
     - +.xbox
     - +.onedriveupdater
     - +.onedrive
-    - +.git.io
-    - +.mshome.net
+    - +.bing
+    - +.azure-mobile.net
+    - +.msgamestudios.com
+    - +.microsoft.cl
     - +.microsoft.com
     - +.microsoft.cz
     - +.microsoft.de
@@ -225,8 +227,8 @@ payload:
     - +.msftnet.org
     - +.msftstatic.com
     - +.msgamesresearch.com
-    - +.msgamestudios.com
-    - +.github.community
+    - +.azurecomcdn.net
+    - +.mshome.net
     - +.msidentity.com
     - +.msocdn.com
     - +.msturing.org
@@ -240,8 +242,8 @@ payload:
     - +.office.com
     - +.office.net
     - +.office365.com
-    - +.onenote.com
-    - +.github.com
+    - +.azure.net
+    - +.onenote.net
     - +.onestore.ms
     - +.opticsforthecloud.net
     - +.outingsapp.com
@@ -305,23 +307,115 @@ payload:
     - +.winhec.com
     - +.winhec.net
     - +.yammer.com
+    - +.aadrm.com
+    - +.mojang.com
+    - +.minecraftshop.com
+    - +.azure-api.net
+    - +.azure-devices-int.net
+    - +.azure-devices.net
+    - +.microsoft.cat
+    - +.azure-sphere.com
+    - +.azure-test.net
+    - +.azure.com
+    - +.onenote.com
+    - +.microsoft.ch
+    - +.azurecosmosdb.com
+    - +.azurecontainer.io
+    - +.azurecosmos.net
+    - +.azurecomm.net
+    - +.azurecosmosdb.info
+    - +.azurecosmosdb.net
+    - +.azuredatabricks.net
+    - +.azuredevopslaunch.com
+    - +.azuredigitaltwin.com
+    - +.azuredigitaltwins.com
+    - +.azuredigitaltwins.net
+    - +.azuredns-prd.info
+    - +.azuredns-prd.org
+    - +.azureedge-test.net
+    - +.azureedge.net
+    - +.azureedge.us
+    - +.azurefd.net
+    - +.azureiotcentral.com
+    - +.azureiotsolutions.com
+    - +.azureiotsuite.com
+    - +.azureplanetscale.info
+    - +.azureplanetscale.net
+    - +.azureserviceprofiler.com
+    - +.azuresmartspaces.net
+    - +.azurestackvalidation.com
+    - +.azurestaticapps.net
+    - +.azurewebsites.net
+    - +.botframework.com
+    - +.cosmosdb.info
+    - +.cosmosdb.net
+    - +.devopsms.com
+    - +.gotcosmos.com
+    - +.management-azure-devices-int.net
+    - +.management-azure-devices.net
+    - +.microsoftazuread-sso.com
+    - +.microsoftazuresponsorships.com
+    - +.microsofteca.com
+    - +.microsoftiotcentral.com
+    - +.msn.net
+    - +.playfab.com
+    - +.playfabapi.com
+    - +.serverlesslibrary.net
+    - +.trafficmanager.net
+    - +.tryfunctions.com
+    - +.windowsazure.com
+    - +.azure-dns.com
+    - +.azure-dns.info
+    - +.azure-dns.net
+    - +.azure-dns.org
+    - +.microsoft.ca
+    - +.flipwithsurface.com
+    - +.microsoftpartnersolutions.com
+    - +.bing123.com
+    - +.bingagencyawards.com
+    - +.bingapis.com
+    - +.bingapistatistics.com
+    - +.bingparachute.com
+    - +.bingsandbox.com
+    - +.bingstatic.com
+    - +.bingvisualsearch.com
+    - +.bingworld.com
+    - +.bluehatnights.com
+    - +.dictate.ms
+    - +.bing.com
+    - +.bing.net
+    - +.masalladeloslimites.com
+    - +.office365love.com
+    - +.microsoftdiplomados.com
+    - +.microsoftlatamholiday.com
+    - +.microsoftmxfilantropia.com
+    - +.microsoft-give.com
+    - +.msunlimitedcloudsummit.com
+    - +.microsoftcloudsummit.com
+    - +.office365tw.com
+    - +.renovacionoffice.com
+    - +.sprinklesapp.com
+    - +.copilot-stg.com
+    - +.copilot.com
+    - +.minecraftservices.com
+    - +.minecraft.net
+    - +.minecraft-services.net
+    - +.callersbane.com
     - +.atom.io
     - +.dependabot.com
-    - +.copilot.com
-    - +.copilot-stg.com
     - +.gh.io
     - +.ghcr.io
     - +.ghe.com
-    - +.microsoft.ch
+    - +.git.io
     - +.github.ai
     - +.github.blog
     - +.github.career
-    - +.onenote.net
-    - +.microsoft.cl
-    - +.githubassets.com
+    - +.github.com
+    - +.github.community
+    - +.github.dev
     - +.github.io
     - +.githubapp.com
-    - +.github.dev
+    - +.githubassets.com
     - +.githubhackathon.com
     - +.githubnext.com
     - +.githubpreview.dev
@@ -343,7 +437,6 @@ payload:
     - +.apisof.net
     - +.appcenter.ms
     - +.blazor.net
-    - +.botframework.com
     - +.codethemicrobit.com
     - +.devopsassessment.net
     - +.dot.net
@@ -392,9 +485,7 @@ payload:
     - +.vscodeedu.app
     - +.vscodeedu.com
     - +.xamarin.com
-    - +.sprinklesapp.com
-    - +.renovacionoffice.com
-    - +.office365tw.com
+    - +.forzarc.com
     - +.msocsp.com
     - +.microsoftnews.cc
     - +.microsoftnews.com
@@ -413,20 +504,20 @@ payload:
     - +.msnkids.com
     - +.microsoftstart.com
     - +.start.com
-    - +.microsoft.cat
-    - +.microsoft.ca
+    - +.microsoft.by
+    - +.microsoft.be
     - +.onedrive.com
     - +.sharepoint.cn
     - +.livefilestore.com
     - +.1drv.com
-    - +.microsoftcloudsummit.com
-    - +.msunlimitedcloudsummit.com
-    - +.microsoft-give.com
-    - +.microsoftmxfilantropia.com
-    - +.microsoftlatamholiday.com
-    - +.microsoftdiplomados.com
-    - +.office365love.com
-    - +.microsoft.by
+    - +.forzaracingchampionship.com
+    - +.forzamotorsport.net
+    - +.forza.net
+    - +.elderscrolls.com
+    - +.doom.com
+    - +.bethsoft.com
+    - +.bethesdagamestudios.com
+    - +.microsoft.az
     - +.gamepass.com
     - +.orithegame.com
     - +.renovacionxboxlive.com
@@ -450,103 +541,13 @@ payload:
     - +.xboxservices.com
     - +.xboxstudios.com
     - +.xbx.lv
-    - +.callersbane.com
-    - +.minecraft-services.net
-    - +.minecraft.net
-    - +.minecraftservices.com
-    - +.minecraftshop.com
-    - +.mojang.com
     - +.beth.games
     - +.bethesda.net
-    - +.bethesdagamestudios.com
-    - +.bethsoft.com
-    - +.doom.com
-    - +.elderscrolls.com
-    - +.forza.net
-    - +.forzamotorsport.net
-    - +.forzaracingchampionship.com
-    - +.forzarc.com
-    - +.microsoft.be
-    - +.aadrm.com
-    - +.azure-api.net
-    - +.azure-devices-int.net
-    - +.azure-devices.net
-    - +.azure-mobile.net
-    - +.azure-sphere.com
-    - +.azure-test.net
-    - +.azure.com
-    - +.azure.net
-    - +.azurecomcdn.net
-    - +.azurecomm.net
-    - +.azurecontainer.io
-    - +.azurecosmos.net
-    - +.azurecosmosdb.com
-    - +.azurecosmosdb.info
-    - +.azurecosmosdb.net
-    - +.azuredatabricks.net
-    - +.azuredevopslaunch.com
-    - +.azuredigitaltwin.com
-    - +.azuredigitaltwins.com
-    - +.azuredigitaltwins.net
-    - +.azuredns-prd.info
-    - +.azuredns-prd.org
-    - +.azureedge-test.net
-    - +.azureedge.net
-    - +.azureedge.us
-    - +.azurefd.net
-    - +.azureiotcentral.com
-    - +.azureiotsolutions.com
-    - +.azureiotsuite.com
-    - +.azureplanetscale.info
-    - +.azureplanetscale.net
-    - +.azureserviceprofiler.com
-    - +.azuresmartspaces.net
-    - +.azurestackvalidation.com
-    - +.azurestaticapps.net
-    - +.azurewebsites.net
-    - +.cosmosdb.info
-    - +.cosmosdb.net
-    - +.devopsms.com
-    - +.gotcosmos.com
-    - +.management-azure-devices-int.net
-    - +.management-azure-devices.net
-    - +.microsoftazuread-sso.com
-    - +.microsoftazuresponsorships.com
-    - +.microsofteca.com
-    - +.microsoftiotcentral.com
-    - +.msn.net
-    - +.playfab.com
-    - +.playfabapi.com
-    - +.serverlesslibrary.net
-    - +.trafficmanager.net
-    - +.tryfunctions.com
-    - +.windowsazure.com
-    - +.azure-dns.com
-    - +.azure-dns.info
-    - +.azure-dns.net
-    - +.azure-dns.org
-    - +.microsoft.az
-    - +.flipwithsurface.com
-    - +.microsoftpartnersolutions.com
-    - +.bing123.com
-    - +.bingagencyawards.com
-    - +.bingapis.com
-    - +.bingapistatistics.com
-    - +.bingparachute.com
-    - +.bingsandbox.com
-    - +.bingstatic.com
-    - +.bingvisualsearch.com
-    - +.bingworld.com
-    - +.bluehatnights.com
-    - +.dictate.ms
-    - +.bing.com
-    - +.bing.net
-    - +.masalladeloslimites.com
-    - +.skype-edf.akadns.net
-    - +.skypedata.akadns.net
-    - +.visualstudio.co.uk
     - +.microsoftstore.com.hk
     - +.live.com.au
+    - +.visualstudio.co.uk
+    - +.skypedata.akadns.net
+    - +.skype-edf.akadns.net
     - +.spoprod-a.akamaihd.net
     - +.applicationinsights.io
     - +.applicationinsights.net
@@ -641,22 +642,6 @@ payload:
     - volic.download.prss.microsoft.com
     - vz.download.prss.microsoft.com
     - windbg.download.prss.microsoft.com
-    - +.cafe.github.com
-    - +.collector.github.com
-    - copilot-telemetry-service.githubusercontent.com
-    - copilot-telemetry.githubusercontent.com
-    - +.microsoftreactor.cn
-    - +.microsoftreactor.com.cn
-    - +.reactorms.com.cn
-    - dc.services.visualstudio.com
-    - download.visualstudio.microsoft.com
-    - rt.services.visualstudio.com
-    - vscode.download.prss.microsoft.com
-    - +.microsoftnews.cn
-    - +.msn.cn
-    - +.browser.events.data.msn.cn
-    - +.browser.events.data.msn.com
-    - +.xboxlive.cn
     - +.21vbc.com
     - +.21vbluecloud.com
     - +.21vbluecloud.net
@@ -758,3 +743,19 @@ payload:
     - +.r.bing.com
     - +.th.bing.com
     - bj1.api.bing.com
+    - +.cafe.github.com
+    - +.collector.github.com
+    - copilot-telemetry-service.githubusercontent.com
+    - copilot-telemetry.githubusercontent.com
+    - +.microsoftreactor.cn
+    - +.microsoftreactor.com.cn
+    - +.reactorms.com.cn
+    - dc.services.visualstudio.com
+    - download.visualstudio.microsoft.com
+    - rt.services.visualstudio.com
+    - vscode.download.prss.microsoft.com
+    - +.microsoftnews.cn
+    - +.msn.cn
+    - +.browser.events.data.msn.cn
+    - +.browser.events.data.msn.com
+    - +.xboxlive.cn

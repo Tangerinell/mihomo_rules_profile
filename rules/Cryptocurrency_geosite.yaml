@@ -1,13 +1,13 @@
 payload:
-    - bybit-exchange.github.io
-    - bybit.ada.support
-    - deribit.cdn.prismic.io
-    - onekey.zendesk.com
     - d3r7nsslvs6aaf.cloudfront.net
     - straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
+    - bybit-exchange.github.io
+    - bybit.ada.support
     - zftksc.cdn-settings.appsflyersdk.com
     - zftksc.launches.appsflyersdk.com
-    - +.nexo.io
+    - deribit.cdn.prismic.io
+    - onekey.zendesk.com
+    - +.wiseid.com
     - +.clearpool.finance
     - +.base.org
     - +.bingx.com
@@ -28,7 +28,7 @@ payload:
     - +.blockfrost.io
     - +.cex.io
     - +.chainid.network
-    - +.nexo.com
+    - +.wisecoin.com
     - +.coinalyze.net
     - +.coinbase.com
     - +.coindesk.com
@@ -103,9 +103,12 @@ payload:
     - +.web3modal.org
     - +.wintermute.com
     - +.zapper.fi
+    - +.redotpay.com
+    - +.straitsx.com
     - +.bybit.com
     - +.bycsi.com
     - +.bytick.com
+    - +.onekeycn.com
     - +.byapis.com
     - +.bycbe.com
     - +.bymj.io
@@ -117,64 +120,24 @@ payload:
     - +.bybit-global.com
     - +.bybit.cloud
     - +.bybitglobal.com
-    - +.deribit.com
-    - +.kraken.com
-    - +.kraken.onl
     - +.kucoin.com
     - +.delets.cash
     - +.aave.com
     - +.blockchair.com
-    - +.wisecoin.com
-    - +.wiseid.com
     - +.wisekey.com
-    - +.devcon.org
-    - +.ethereum.foundation
-    - +.ethereum.org
-    - +.etherscan.io
-    - +.localbitcoins.com
-    - +.localbitcoinschain.com
+    - +.onekey.so
+    - +.onekey-asset.com
+    - +.deribit.com
+    - +.coinonecorp.com
     - +.zb.app
     - +.zb.com
     - +.zb.io
     - +.zb.live
+    - +.asproex.com
+    - +.asproexapi.com
     - +.bestchange.com
     - +.bestchange.net
     - +.bestchange.ru
-    - +.coinonecore.com
-    - +.coinonecorp.com
-    - +.gate.com
-    - +.gate.io
-    - +.bitsquare.io
-    - +.gate.tv
-    - +.gateapi.io
-    - +.gatedata.org
-    - +.gateimg.com
-    - +.gateio.live
-    - +.gateio.services
-    - +.lighter.exchange
-    - +.lighter.xyz
-    - +.bisq.network
-    - +.bisq.io
-    - +.saasexch.io
-    - +.okex.com
-    - +.okx-dns.com
-    - +.okx-dns1.com
-    - +.okx-dns2.com
-    - +.okx.ac
-    - +.okx.cab
-    - +.okx.com
-    - +.xlayer.tech
-    - +.saasexch.info
-    - +.redotpay.com
-    - +.saasexch.com
-    - +.saasexch.co
-    - +.saasexch.cc
-    - +.nftstatic.com
-    - +.isafepal.com
-    - +.safepal.com
-    - +.trustwallet.com
-    - +.asproex.com
-    - +.asproexapi.com
     - +.bitflyer.com
     - +.bitflyer.jp
     - +.htx.com
@@ -187,12 +150,13 @@ payload:
     - +.huobiasia.vip
     - +.huobigroup.com
     - +.huobitoken.com
-    - +.onekey-asset.com
-    - +.onekey.so
-    - +.onekeycn.com
-    - +.straitsx.com
-    - +.wyndlabs.ai
-    - +.wynd.network
+    - +.localbitcoins.com
+    - +.localbitcoinschain.com
+    - +.nexo.com
+    - +.nexo.io
+    - +.isafepal.com
+    - +.safepal.com
+    - +.trustwallet.com
     - +.binance.cc
     - +.binance.charity
     - +.binance.cloud
@@ -230,13 +194,49 @@ payload:
     - +.bsappapi.cc
     - +.bsappapi.com
     - +.bscdnweb.com
+    - +.nftstatic.com
+    - +.saasexch.cc
+    - +.saasexch.co
+    - +.saasexch.com
+    - +.saasexch.info
+    - +.saasexch.io
+    - +.bisq.io
+    - +.bisq.network
+    - +.bitsquare.io
+    - +.devcon.org
+    - +.ethereum.foundation
+    - +.ethereum.org
+    - +.etherscan.io
+    - +.gate.com
+    - +.gate.io
+    - +.gate.tv
+    - +.gateapi.io
+    - +.gatedata.org
+    - +.gateimg.com
+    - +.gateio.live
+    - +.gateio.services
+    - +.kraken.com
+    - +.kraken.onl
+    - +.lighter.exchange
+    - +.lighter.xyz
+    - +.coinonecore.com
+    - +.okex.com
+    - +.okx-dns.com
+    - +.okx-dns1.com
+    - +.okx-dns2.com
+    - +.okx.ac
+    - +.okx.cab
+    - +.okx.com
+    - +.xlayer.tech
+    - +.wynd.network
+    - +.wyndlabs.ai
+    - +.zklighter.elliot.ai
+    - +.wisekey.com.hk
+    - +.coinone.co.kr
     - +.xhpjc6-cdn-settings.appsflyersdk.com
     - +.pod-15-sunco-ws.zendesk.com
     - +.redotpay.zendesk.com
-    - +.zklighter.elliot.ai
-    - +.coinone.co.kr
-    - +.wisekey.com.hk
     - +.btcbox.co.jp
-    - +.rp-static-apne1.s3.ap-northeast-1.amazonaws.com
     - +.okx.com.cdn.cloudflare.net
+    - +.rp-static-apne1.s3.ap-northeast-1.amazonaws.com
     - +.oklink.com
