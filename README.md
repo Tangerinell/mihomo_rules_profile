@@ -169,6 +169,15 @@ proxy-providers:
 1. **provider 名称唯一**：不要重复使用 `Node-3`，也不要和已有名称冲突。
 2. **path 唯一**：例如 `providers_3.yaml`，不要复用 `providers_1.yaml`。
 
+#### 常用名称覆写
+
+| 字段 | 类型 | 说明 |
+| --- | --- | --- |
+| `additional-prefix` | 字符串 | 给该 provider 的所有节点名添加固定前缀，例如 `"3✈️"`。用于区分订阅来源；不要包含地区词或旗帜。 |
+| `proxy-name` | 列表 | 对节点名做正则替换，每项包含 `pattern`（要替换的正则）和 `target`（替换文本）。例如 Node-1 把 `"新加坡"` 替换为 `"🇸🇬"`；也支持捕获组，如 `pattern: "IPLC-(.*?)倍"`、`target: "iplc x $1"`。 |
+
+> proxy-providers 参数解析见 [官方文档](https://wiki.metacubex.one/config/proxy-providers/)
+
 
 ### 移除订阅
 
