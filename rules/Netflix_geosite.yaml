@@ -2,17 +2,11 @@ payload:
     - +.fast.com
     - +.netflix.ca
     - +.netflix.com
+    - +.netflix.com.edgesuite.net
     - +.netflix.net
-    - +.netflixinvestor.com
-    - +.netflixtechblog.com
-    - +.nflxext.com
-    - +.nflximg.com
-    - +.nflximg.net
-    - +.nflxsearch.net
-    - +.nflxso.net
-    - +.nflxvideo.net
     - +.netflixdnstest0.com
     - +.netflixdnstest1.com
+    - +.netflixdnstest10.com
     - +.netflixdnstest2.com
     - +.netflixdnstest3.com
     - +.netflixdnstest4.com
@@ -21,5 +15,11 @@ payload:
     - +.netflixdnstest7.com
     - +.netflixdnstest8.com
     - +.netflixdnstest9.com
-    - +.netflixdnstest10.com
-    - +.netflix.com.edgesuite.net
+    - +.netflixinvestor.com
+    - +.netflixtechblog.com
+    - +.nflxext.com
+    - +.nflximg.com
+    - +.nflximg.net
+    - +.nflxsearch.net
+    - +.nflxso.net
+    - +.nflxvideo.net

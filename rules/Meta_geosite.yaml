@@ -1,41 +1,46 @@
 payload:
-    - fbcdn-a.akamaihd.net
-    - developers.facebook.com
-    - +.atmeta.com
-    - +.meta.com
-    - +.wa.me
-    - +.whatsapp-plus.info
-    - +.whatsapp-plus.me
-    - +.whatsapp-plus.net
-    - +.whatsapp.cc
-    - +.whatsapp.com
-    - +.whatsapp.info
-    - +.whatsapp.net
-    - +.whatsapp.org
-    - +.whatsapp.tv
-    - +.whatsappbrand.com
     - +.aboutfacebook.com
     - +.accessfacebookfromschool.com
+    - +.accountkit.com
     - +.acebooik.com
     - +.acebook.com
+    - +.achat-followers-instagram.com
+    - +.acheter-followers-instagram.com
+    - +.acheterdesfollowersinstagram.com
+    - +.acheterfollowersinstagram.com
     - +.advancediddetection.com
+    - +.analytics.facebook.com
     - +.askfacebook.net
     - +.askfacebook.org
     - +.atdmt2.com
     - +.atlasdmt.com
     - +.atlasonepoint.com
+    - +.atmeta.com
+    - +.atscaleconference.com
+    - +.binoculus.com
+    - +.bookstagram.com
+    - +.botorch.org
+    - +.buck.build
+    - +.buckbuild.com
     - +.buyingfacebooklikes.com
+    - +.buyoculus.com
     - +.careersatfb.com
+    - +.carstagram.com
+    - +.cdninstagram.com
     - +.celebgramme.com
+    - +.chickstagram.com
     - +.china-facebook.com
     - +.click-url.com
     - +.como-hackearfacebook.com
+    - +.componentkit.org
     - +.crowdtangle.com
     - +.dacebook.com
     - +.dlfacebook.com
     - +.dotfacebook.com
     - +.dotfacebook.net
+    - +.draftjs.org
     - +.expresswifi.com
+    - +.f8.com
     - +.faacebok.com
     - +.faacebook.com
     - +.faasbook.com
@@ -125,7 +130,11 @@ payload:
     - +.facebook30.net
     - +.facebook30.org
     - +.facebook4business.com
+    - +.facebookads.com
     - +.facebookadvertisingsecrets.com
+    - +.facebookappcenter.info
+    - +.facebookappcenter.net
+    - +.facebookappcenter.org
     - +.facebookatschool.com
     - +.facebookawards.com
     - +.facebookblueprint.net
@@ -137,11 +146,13 @@ payload:
     - +.facebookck.com
     - +.facebookclub.com
     - +.facebookcom.com
+    - +.facebookconnect.com
     - +.facebookconsultant.org
     - +.facebookcoronavirus.com
     - +.facebookcovers.org
     - +.facebookcredits.info
     - +.facebookdating.net
+    - +.facebookdevelopergarage.com
     - +.facebookdusexe.org
     - +.facebookemail.com
     - +.facebookenespanol.com
@@ -214,6 +225,7 @@ payload:
     - +.facebooktv.org
     - +.facebookvacation.com
     - +.facebookw.com
+    - +.facebookwork.com
     - +.facebookworld.com
     - +.facebool.com
     - +.facebool.info
@@ -258,6 +270,7 @@ payload:
     - +.facewook.com
     - +.facfacebook.com
     - +.facfebook.com
+    - +.faciometrics.com
     - +.fackebook.com
     - +.facnbook.com
     - +.facrbook.com
@@ -276,6 +289,7 @@ payload:
     - +.fasebokk.com
     - +.fasebook.com
     - +.faseboox.com
+    - +.fasttext.cc
     - +.favebook.com
     - +.faycbok.com
     - +.fb.careers
@@ -288,13 +302,19 @@ payload:
     - +.fbboostyourbusiness.com
     - +.fbcdn.com
     - +.fbcdn.net
+    - +.fbf8.com
     - +.fbfeedback.com
     - +.fbhome.com
     - +.fbidb.io
     - +.fbinc.com
+    - +.fbinfer.com
     - +.fbinnovation.com
+    - +.fblitho.com
     - +.fbmarketing.com
+    - +.fbmessenger.com
+    - +.fbredex.com
     - +.fbreg.com
+    - +.fbrell.com
     - +.fbrpms.com
     - +.fbsbx.com
     - +.fbsbx.net
@@ -329,6 +349,9 @@ payload:
     - +.ffacebook.com
     - +.fgacebook.com
     - +.ficeboock.com
+    - +.flow.dev
+    - +.flow.org
+    - +.flowtype.org
     - +.fmcebook.com
     - +.fnacebook.com
     - +.fosebook.com
@@ -344,6 +367,7 @@ payload:
     - +.freefacebookads.net
     - +.freefblikes.com
     - +.freindfeed.com
+    - +.frescolib.org
     - +.friendbook.info
     - +.friendfed.com
     - +.friendfeed-api.com
@@ -358,10 +382,14 @@ payload:
     - +.gacebook.com
     - +.gameroom.com
     - +.gfacecbook.com
+    - +.graph-fallback.instagram.com
+    - +.graph.instagram.com
     - +.groups.com
     - +.hackerfacebook.com
     - +.hackfacebook.com
     - +.hackfacebookid.com
+    - +.hacklang.org
+    - +.hhvm.com
     - +.hifacebook.info
     - +.howtohackfacebook-account.com
     - +.hsfacebook.com
@@ -369,95 +397,6 @@ payload:
     - +.httpsfacebook.com
     - +.httpwwwfacebook.com
     - +.i.org
-    - +.internet.org
-    - +.klik.me
-    - +.liverail.com
-    - +.liverail.tv
-    - +.login-account.net
-    - +.markzuckerberg.com
-    - +.midentsolutions.com
-    - +.mobilefacebook.com
-    - +.moneywithfacebook.com
-    - +.myfbfans.com
-    - +.newsfeed.com
-    - +.nextstop.com
-    - +.online-deals.net
-    - +.opencreate.org
-    - +.reachtheworldonfacebook.com
-    - +.shopfacebook.com
-    - +.sportsfacebook.com
-    - +.sportstream.com
-    - +.supportfacebook.com
-    - +.terragraph.com
-    - +.tfbnw.net
-    - +.thefacebook.com
-    - +.thefacebook.net
-    - +.thefind.com
-    - +.toplayerserver.com
-    - +.viewpointsfromfacebook.com
-    - +.whyfacebook.com
-    - +.worldhack.com
-    - +.www-facebook.com
-    - +.wwwfacebok.com
-    - +.wwwfacebook.com
-    - +.wwwmfacebook.com
-    - +.zuckerberg.com
-    - +.zuckerberg.net
-    - +.facebookwork.com
-    - +.redkix.com
-    - +.workplace.com
-    - +.workplaceusecases.com
-    - +.accountkit.com
-    - +.atscaleconference.com
-    - +.botorch.org
-    - +.buck.build
-    - +.buckbuild.com
-    - +.componentkit.org
-    - +.draftjs.org
-    - +.f8.com
-    - +.facebookappcenter.info
-    - +.facebookappcenter.net
-    - +.facebookappcenter.org
-    - +.facebookconnect.com
-    - +.facebookdevelopergarage.com
-    - +.faciometrics.com
-    - +.fasttext.cc
-    - +.fbf8.com
-    - +.fbinfer.com
-    - +.fblitho.com
-    - +.fbredex.com
-    - +.fbrell.com
-    - +.flow.dev
-    - +.flow.org
-    - +.flowtype.org
-    - +.frescolib.org
-    - +.hacklang.org
-    - +.hhvm.com
-    - +.makeitopen.com
-    - +.mcrouter.net
-    - +.mcrouter.org
-    - +.messengerdevelopers.com
-    - +.ogp.me
-    - +.opengraphprotocol.com
-    - +.opengraphprotocol.org
-    - +.parse.com
-    - +.pyrobot.org
-    - +.react.com
-    - +.reactjs.com
-    - +.reactjs.org
-    - +.recoiljs.org
-    - +.rocksdb.com
-    - +.rocksdb.net
-    - +.rocksdb.org
-    - +.yogalayout.com
-    - +.achat-followers-instagram.com
-    - +.acheter-followers-instagram.com
-    - +.acheterdesfollowersinstagram.com
-    - +.acheterfollowersinstagram.com
-    - +.bookstagram.com
-    - +.carstagram.com
-    - +.cdninstagram.com
-    - +.chickstagram.com
     - +.ig.me
     - +.igcdn.com
     - +.igsonar.com
@@ -513,27 +452,34 @@ payload:
     - +.instgram.com
     - +.intagram.com
     - +.intagrm.com
+    - +.internet.org
     - +.intgram.com
     - +.kingstagram.com
-    - +.lnstagram-help.com
-    - +.theinstagramhack.com
-    - +.oninstagram.com
-    - +.online-instagram.com
-    - +.onlineinstagram.com
-    - +.web-instagram.net
-    - +.wwwinstagram.com
-    - +.fbmessenger.com
-    - +.m.me
-    - +.messenger.com
-    - +.nbabot.net
+    - +.klik.me
+    - +.liverail.com
+    - +.liverail.tv
     - +.llama.com
+    - +.lnstagram-help.com
+    - +.login-account.net
+    - +.m.me
+    - +.makeitopen.com
+    - +.markzuckerberg.com
+    - +.mcrouter.net
+    - +.mcrouter.org
+    - +.messenger.com
+    - +.messengerdevelopers.com
     - +.meta.ai
+    - +.meta.com
     - +.metaaiusercontent.com
     - +.metaaivm.com
+    - +.midentsolutions.com
+    - +.mobilefacebook.com
+    - +.moneywithfacebook.com
     - +.muse.ai
-    - +.vibes.ai
-    - +.binoculus.com
-    - +.buyoculus.com
+    - +.myfbfans.com
+    - +.nbabot.net
+    - +.newsfeed.com
+    - +.nextstop.com
     - +.ocul.us
     - +.oculus-china.com
     - +.oculus.com
@@ -548,11 +494,64 @@ payload:
     - +.oculusforbusiness.com
     - +.oculusrift.com
     - +.oculusvr.com
+    - +.ogp.me
+    - +.oninstagram.com
+    - +.online-deals.net
+    - +.online-instagram.com
+    - +.onlineinstagram.com
+    - +.opencreate.org
+    - +.opengraphprotocol.com
+    - +.opengraphprotocol.org
+    - +.parse.com
+    - +.pixel.facebook.com
     - +.powersunitedvr.com
+    - +.pyrobot.org
+    - +.reachtheworldonfacebook.com
+    - +.react.com
+    - +.reactjs.com
+    - +.reactjs.org
+    - +.recoiljs.org
+    - +.redkix.com
+    - +.rocksdb.com
+    - +.rocksdb.net
+    - +.rocksdb.org
+    - +.shopfacebook.com
+    - +.sportsfacebook.com
+    - +.sportstream.com
+    - +.supportfacebook.com
+    - +.terragraph.com
+    - +.tfbnw.net
+    - +.thefacebook.com
+    - +.thefacebook.net
+    - +.thefind.com
+    - +.theinstagramhack.com
     - +.threads.com
     - +.threads.net
-    - +.analytics.facebook.com
-    - +.facebookads.com
-    - +.pixel.facebook.com
-    - +.graph.instagram.com
-    - +.graph-fallback.instagram.com
+    - +.toplayerserver.com
+    - +.vibes.ai
+    - +.viewpointsfromfacebook.com
+    - +.wa.me
+    - +.web-instagram.net
+    - +.whatsapp-plus.info
+    - +.whatsapp-plus.me
+    - +.whatsapp-plus.net
+    - +.whatsapp.cc
+    - +.whatsapp.com
+    - +.whatsapp.info
+    - +.whatsapp.net
+    - +.whatsapp.org
+    - +.whatsapp.tv
+    - +.whatsappbrand.com
+    - +.whyfacebook.com
+    - +.workplace.com
+    - +.workplaceusecases.com
+    - +.worldhack.com
+    - +.www-facebook.com
+    - +.wwwfacebok.com
+    - +.wwwfacebook.com
+    - +.wwwinstagram.com
+    - +.wwwmfacebook.com
+    - +.yogalayout.com
+    - +.zuckerberg.com
+    - +.zuckerberg.net
+    - fbcdn-a.akamaihd.net
